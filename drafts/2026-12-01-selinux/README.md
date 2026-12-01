@@ -17,3 +17,7 @@ No LaTeX or PDF build of these drafts exists yet.
 Publication notes: in the public copy of the gap draft, internal absolute
 paths were reduced to basenames, and "shared box account" was written as
 "shared launcher account". The white paper needed no such redaction.
+
+## Canonical version
+
+The LaTeX source in `tex/main.tex` (PDF: `tex/main.pdf`, sha256 5e78853193b49baf0f638cac2c17d6e6e4fb59866c0573a136884f660606c984) is canonical. The Markdown files are preliminary and superseded.

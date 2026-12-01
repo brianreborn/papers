@@ -1,3 +1,5 @@
+> SUPERSEDED: merged into the canonical LaTeX paper at tex/main.tex (tex/main.pdf). Kept for history.
+
 # Gap: where we need official Grok Bot support
 
 Publication note (2026-12-01): for this public copy, internal absolute
