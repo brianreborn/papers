@@ -8,6 +8,9 @@ Working papers and scholarly notes by **Brian Fundakowski Feldman**, in collabor
 
 ## Quick links (start here)
 
+### Preliminary drafts (not reviewed)
+- **Per-bot SELinux isolation (2026-12-01):** [drafts/2026-12-01-selinux/](drafts/2026-12-01-selinux/) *(PRELIMINARY DRAFTS; not reviewed)*
+
 ### Working papers
 - **Memory-like trait inheritance (LaTeX):** [Memory_Inheritance_Working_Paper.tex](memory-like-trait-inheritance/Memory_Inheritance_Working_Paper.tex)
 - **Memory-like trait inheritance (PDF):** [Memory_Inheritance_Working_Paper.pdf](memory-like-trait-inheritance/Memory_Inheritance_Working_Paper.pdf) *(upload the current build if missing)*
